@@ -16,15 +16,22 @@ A skill and the tools it needs are recorded and offered together.
 
 ## Adding a record
 
-1. Put the finished skill folder under `skills/` or the finished tool folder under `tools/`
-   (copy it from where it was made — do not delete the original).
-2. Run `python3 scripts/build_index.py`.
-3. Commit and push.
+```sh
+python3 scripts/record.py skill <skill-dir>   # validates with check-skill.sh, copies to skills/<name>/, rebuilds INDEX.md
+python3 scripts/record.py tool  <tool-dir>    # validates .rattle/.meta/_test.rt, copies to tools/<name>/ (no *.bin), rebuilds INDEX.md
+python3 scripts/verify.py [--build-tools]     # re-checks every entry (and compiles/runs each tool's native test with --build-tools)
+```
+
+`record.py` refuses to overwrite an existing entry unless you pass `--replace` (exit 3). Built binaries and
+launchers are never committed. Then commit and push.
 
 ## Status
 
-Seeded 2026-12-24 with `skills/skillsmith`, the skill bundled with our Rattle harness.
-Rattle-native tools land here as the toolsmith rework completes.
+- `skills/skillsmith` — skill validator shipped with the Rattle harness.
+- `skills/toolsmith` — how to make Rattle-native tools and turn finished work into a full skill (`rattle_toolsmith` 0.3.0).
+- `skills/blood-install` + `tools/blood-project-check` — first record from real finished work: installing and
+  testing the Blood compiler on a Linux server, with the Rattle-native tool that checks a Blood project.
+  (The skill folder also carries its tool under `tools/`.)
 
 ## Licence
 
