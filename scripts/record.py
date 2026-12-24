@@ -4,7 +4,6 @@
 Usage:
   python3 scripts/record.py skill <skill-dir> [--replace]
   python3 scripts/record.py tool  <tool-dir>  [--replace]
-  python3 scripts/record.py --all <manifest.json>
 
 What it does
   skill: validates <skill-dir> with skills/skillsmith/scripts/check-skill.sh, then copies the
