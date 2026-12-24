@@ -1,7 +1,7 @@
 # rattle-library
 
-The record of every skill and tool we build with and for **Rattle** — kept in one repo so it can be
-offered to the Rattle community when ready (the same idea as the 300+ Claude Code skills library,
+The public record of every skill and tool we build with and for **Rattle** — kept in one repo so it
+can be offered to the Rattle community (the same idea as the 300+ Claude Code skills library,
 but native to Rattle).
 
 ## What lives here
@@ -23,10 +23,9 @@ A skill and the tools it needs are recorded and offered together.
 
 ## Status
 
-- `skills/skillsmith` — the Rattle-harness skillsmith skill (seeded 2026-12-24).
-- Rattle-native tools: await the toolsmith rework (Rattle tools instead of Lua); the first ones
-  recorded here will be real tools promoted by `rattle_toolsmith`.
+Seeded 2026-12-24 with `skills/skillsmith`, the skill bundled with our Rattle harness.
+Rattle-native tools land here as the toolsmith rework completes.
 
 ## Licence
 
-Not chosen yet — this repo is private until Bobby decides it goes public.
+Apache-2.0 — see [LICENSE](LICENSE). Same licence as Rattle.
